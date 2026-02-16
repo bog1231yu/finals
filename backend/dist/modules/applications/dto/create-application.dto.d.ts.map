@@ -1,0 +1,1 @@
+{"version":3,"file":"create-application.dto.d.ts","sourceRoot":"","sources":["../../../../src/modules/applications/dto/create-application.dto.ts"],"names":[],"mappings":"AAEA,qBAAa,oBAAoB;IAE/B,KAAK,EAAE,MAAM,CAAC;IAId,WAAW,CAAC,EAAE,MAAM,CAAC;CACtB;AAED,qBAAa,0BAA0B;IAErC,MAAM,EAAE,MAAM,CAAC;IAIf,WAAW,CAAC,EAAE,MAAM,CAAC;IAIrB,eAAe,CAAC,EAAE,MAAM,CAAC;CAC1B"}
